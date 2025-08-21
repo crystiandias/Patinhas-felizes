@@ -1,0 +1,20 @@
+/*todos os codigos aqui se aplicarao a todas as paginas*/
+
+@media (max-width: 768px) {
+  
+
+}
+@media (min-width: 769px) {
+  
+
+
+}
+
+.content{
+ width: 80%;
+
+}
+
+body{
+    margin: 0px;
+}
